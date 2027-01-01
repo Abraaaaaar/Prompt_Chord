@@ -14,46 +14,32 @@
     </button>
     <a class="support-link" href="../index.html#support">Support</a>
   </nav>
-</header><main class="wrap" id="main"><div class="policy"><aside><strong>On this page</strong><a href="#sharing">What leaves your device</a><a href="#google">Google processing</a><a href="#storage">Local storage and controls</a><a href="#website">Website visits</a><a href="#contact">Reporting and contact</a></aside><article><h1>Privacy policy</h1><small>PromptChord for Windows · Version 2 · Effective <time datetime="2026-12-30">December 30, 2026</time></small><p class="note">When you refine text, PromptChord sends it directly to Google Gemini using your API key. Check the selection before pressing a shortcut.</p><p>PromptChord is for adults aged 18 and over working in professional or business settings. Use it in a <a href="https://ai.google.dev/gemini-api/docs/available-regions">supported region</a>. In the EEA, Switzerland and the UK, use paid Gemini services. You are responsible for any provider charges.</p><section id="sharing"><h2>What leaves your device</h2><p>When you trigger a refinement, the desktop app uses the clipboard to read the
-selection. If you enable auto-select for an application, the app can select and
-send the entire focused field or document when it cannot capture a selection.
-Check the active window and selection before using a shortcut.</p><p>The app sends the draft, rewriting instructions, selected mode's system prompt
-(including any custom instructions), model and generation settings to Google
-over HTTPS using your key. Google also receives connection and usage information.
-Refreshing the model list contacts Google with your key without sending a draft.
-The developer does not operate a prompt relay. The app listens for configured
-shortcuts and does not maintain a keystroke history.</p><p>Do not send personal data, credentials, private keys, confidential material or
-another person's information. The app checks for a limited set of secret patterns.
-It cannot recognize every sensitive value. AI output can replace the selection
-automatically. Review it before relying on it or sending it elsewhere.</p></section><section id="google"><h2>Google processing</h2><p>Under <a href="https://ai.google.dev/gemini-api/terms">Google's Gemini API terms</a>,
-where unpaid processing terms apply, Google may use inputs and outputs to improve
-products and human reviewers may read them. Under paid processing terms Google
-does not use prompts or responses for product improvement, but may retain them
-for a limited period for safety, abuse prevention and legal obligations.
-Google's terms describe regional exceptions, usage data and retention.
-See also <a href="https://policies.google.com/privacy">Google's privacy policy</a>.</p></section><section id="storage"><h2>Local storage and controls</h2><p>Windows Credential Manager holds the key. In <strong>Safety &amp; system</strong>, choose
-  <strong>Remove</strong> to delete the stored key. Copies of the app using the same Windows
-  credential may share it. Removing it locally does not revoke it at Google.
-  Revoke a compromised key with the provider.</p><p>Settings, consent, shortcuts, app allowlists and custom instructions persist
-  in local configuration files. Avoid putting secrets in custom instructions.
-  Use <strong>Open config.json</strong> to inspect your settings. A packaged installation can
-  copy settings from a standalone installation once, leaving the original intact.
-  Review and remove unwanted custom modes and allowlist entries in the dashboard.</p><p>Drafts and responses are used in memory for editing and undo. Session counters
-  reset on exit. The app does not maintain a disk history of rewrites. Other apps,
-  clipboard history or sync, and the destination document may retain copies.
-  Closing the app cannot delete those copies.</p><p><strong>Safety &amp; system → Withdraw consent</strong> stops new Gemini requests. Restart and
-  review setup to opt back in. Withdrawal cannot recall earlier submissions.
-  Remove the stored key separately before uninstalling if desired.</p></section><section id="website"><h2>Website visits</h2><p>GitHub Pages hosts this site. GitHub <a href="https://docs.github.com/en/pages/getting-started-with-github-pages/what-is-github-pages#data-collection">logs visitor IP addresses</a> for security. The site uses local fonts and images, with no analytics or advertising scripts. Switching between examples changes the text in your browser. It sends nothing to Gemini.</p></section><section id="contact"><h2>Reporting and contact</h2><p><strong>Report AI output</strong> opens a public GitHub issue form after confirmation. No
-prompt, response, key, screenshot or diagnostic payload is attached. Opening
-GitHub involves a separate service subject to <a href="https://docs.github.com/en/site-policy/privacy-policies/github-general-privacy-statement">GitHub's privacy statement</a>.
-Only submit a general description. Public reports and your GitHub identity can
-be visible to anyone. Never post private details, including for a privacy request.</p><p>For private support, privacy requests or AI output concerns, email
-<a href="mailto:support.promptchord@gmail.com">support.promptchord@gmail.com</a>.
-Include only a general description. Do not send API keys, prompts, responses,
-personal data or screenshots containing confidential information. The support
-mailbox receives your email address and the information you choose to include
-so the maintainer can respond. Sending a support email is optional.
-For information held by Google, use <a href="https://myaccount.google.com/data-and-privacy">Google's privacy controls</a>.</p></section></article></div></main><footer class="wrap">
+</header><main class="wrap" id="main"><div class="policy"><aside><strong>On this page</strong><a href="#sharing">What leaves your device</a><a href="#google">Google processing</a><a href="#storage">Local storage and controls</a><a href="#website">Website visits</a><a href="#contact">Reporting and contact</a></aside><article><h1>Privacy policy</h1><small>PromptChord for Windows · Publisher: Abrar Labib · Version 3 · Effective <time datetime="2027-01-01">January 1, 2027</time></small>
+<p class="note">PromptChord uses Google Gemini to rewrite text for adults aged 18+ working in professional or business settings. Use it only in a <a href="https://ai.google.dev/gemini-api/docs/available-regions">supported region</a>. The EEA, Switzerland and the UK require paid Gemini services. You supply your own API key and are responsible for any provider charges.</p>
+<section id="sharing"><h2>What leaves your device</h2>
+<p>When you trigger a refinement, the desktop app uses the clipboard to read the selection. Check the window and highlight just the text you want to send. Some editors copy a whole line without a selection. PromptChord checks for known cases but cannot verify the selection in every application.</p>
+<p>Auto-select is off by default. If you enable it and list an app, PromptChord asks each time it detects an empty selection in a supported field. The dialog shows the app and length. Choosing <strong>Send entire field</strong> can send a whole document. Cancel or let the dialog time out to stop the operation.</p>
+<p>The app sends the draft, rewriting instructions, selected mode's system prompt (including any custom instructions), model and generation settings to Google over HTTPS using your key. Google also receives connection and usage information. Refreshing the model list contacts Google with your key without sending a draft. The developer does not operate a prompt relay. The app listens for configured shortcuts and does not maintain a keystroke history.</p>
+<p>Do not send personal data, credentials, private keys, confidential material or another person's information. The app checks for a limited set of secret patterns. It cannot recognize every sensitive value. AI output can replace the selection automatically. Review it before relying on it or sending it elsewhere.</p>
+</section>
+<section id="google"><h2>Google processing</h2>
+<p>Under <a href="https://ai.google.dev/gemini-api/terms">Google's Gemini API terms</a>, where unpaid processing terms apply, Google may use inputs and outputs to improve products and human reviewers may read them. Under paid processing terms Google does not use prompts or responses for product improvement, but may retain them for a limited period for safety, abuse prevention and legal obligations. Google's terms describe regional exceptions, usage data and retention. See also <a href="https://policies.google.com/privacy">Google's privacy policy</a>.</p>
+</section>
+<section id="storage"><h2>Local storage and controls</h2>
+<p>Windows Credential Manager holds the key. In <strong>Safety &amp; system</strong>, choose <strong>Remove</strong> to delete the stored key. Copies of the app using the same Windows credential may share it. Removing it locally does not revoke it at Google. Revoke a compromised key with the provider.</p>
+<p>Settings, consent, shortcuts, app allowlists and custom instructions persist in local configuration files. Avoid putting secrets in custom instructions. Use <strong>Open config.json</strong> to inspect your settings. A packaged installation can copy settings from a standalone installation once, leaving the original intact. Review and remove unwanted custom modes and allowlist entries in the dashboard.</p>
+<p>PromptChord temporarily holds a copy of supported clipboard formats in memory. It clears the captured draft from the clipboard before contacting Gemini and attempts to restore the previous contents if you have not copied something else. Some formats cannot be restored. PromptChord requests Windows history and cloud sync exclusions for its own writes. Other apps, the original copy, clipboard tools and the destination document may retain data. A manual copy remains on the clipboard until replaced or cleared.</p>
+<p>PromptChord keeps the latest eligible original and rewrite in memory for up to 10 minutes for undo. Successful undo, a newer replacement, withdrawal or exit releases that text. A manual insertion dialog closes after 10 minutes or sooner if dismissed, replaced or consent is withdrawn. Session counters reset on exit. The app does not maintain a disk history of rewrites.</p>
+<p><strong>Safety &amp; system → Withdraw consent</strong> stops new Gemini requests and clears undo and pending results. It cannot recall earlier submissions or reverse an edit already made. Restart and review setup to opt back in. If settings cannot be saved, withdrawal applies only for the session. Remove the stored key separately before uninstalling if desired.</p>
+</section>
+<section id="website"><h2>Website visits</h2>
+<p>The <a href="https://abraaaaaar.github.io/Prompt_Chord/">PromptChord website</a> uses <a href="https://docs.github.com/en/pages/getting-started-with-github-pages/what-is-github-pages">GitHub Pages</a>. GitHub logs visitor IP addresses for security. The website's examples run in your browser without sending text to Gemini.</p>
+</section>
+<section id="contact"><h2>Reporting and contact</h2>
+<p><strong>Report AI output</strong> opens a public GitHub issue form after confirmation. No prompt, response, key, screenshot or diagnostic payload is attached. Opening GitHub involves a separate service subject to <a href="https://docs.github.com/en/site-policy/privacy-policies/github-general-privacy-statement">GitHub's privacy statement</a>. Only submit a general description. Public reports and your GitHub identity can be visible to anyone. Never post private details, including for a privacy request.</p>
+<p>For private support, privacy requests or AI output concerns, email <a href="mailto:support.promptchord@gmail.com">support.promptchord@gmail.com</a>. Include only a general description. Do not send API keys, prompts, responses, personal data or screenshots containing confidential information. The support mailbox receives your email address and the information you choose to include so the maintainer can respond. Sending a support email is optional. For information held by Google, use <a href="https://myaccount.google.com/data-and-privacy">Google's privacy controls</a>.</p>
+</section>
+</article></div></main><footer class="wrap">
   <a href="#top" class="brand"><img src="../assets/prism.png" alt="" width="36" height="36">PromptChord</a>
   <a href="index.html">Privacy policy</a>
   <a href="../index.html#support">Support</a>
